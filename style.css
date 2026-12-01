@@ -119,3 +119,14 @@ h3 { font-size: 17px; margin: 0 0 8px; }
 .doc th { color: var(--text); background: var(--surface-2); }
 .doc td { color: var(--text-2); }
 .foot .pages a { margin-right: 16px; }
+
+/* the language switch: two plain links, French at /, English at /en/ */
+.lang { display: flex; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 999px; }
+.lang a { text-decoration: none; color: var(--text-2); font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+.lang a:hover { color: var(--accent); }
+.lang a[aria-current="page"] { background: var(--accent); color: var(--page); }
+.foot .translation { font-style: italic; }
+.top .links { margin-left: auto; }
+@media (max-width: 520px) {
+  .top .links { order: 1; width: 100%; margin-left: 0; }
+}
